@@ -20,5 +20,13 @@
    git clone https://github.com/JasonL111/GeneralStart
    cd GeneralStart
    chmod +x GeneralStart.sh
+   ```
+2. 修改参数并执行：
+    先在文件中填写你想要更换为的端口。
+   ```bash
+   nano GeneralStart.sh
+   ```
+   然后执行
+   ```bash
    ./GeneralStart.sh
    ```
